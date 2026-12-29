@@ -1,0 +1,24 @@
+# Dépendances Python de la plateforme SAA OCR (testées avec Python 3.9.13, Windows 10/11 64 bits)
+# Installation :  python -m pip install -r requirements.txt
+
+# Serveur web
+Flask==3.1.3
+Werkzeug==3.1.8
+waitress==3.0.2
+python-dotenv==1.2.1
+
+# Base de données PostgreSQL
+psycopg2-binary==2.9.12
+
+# Lecture des documents (OCR)
+easyocr==1.7.2
+torch==2.8.0
+torchvision==0.23.0
+opencv-python==4.11.0.86
+numpy==1.26.4
+Pillow==11.3.0
+
+# Relecture précise des lieux écrits en arabe (lancée dans un processus séparé)
+paddlepaddle==2.6.2
+paddleocr==2.9.1
+protobuf==3.20.2

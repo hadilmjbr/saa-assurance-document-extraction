@@ -1,0 +1,34 @@
+# ---- Secrets and installation-specific settings (never commit)
+.env
+.env.*
+!.env.example
+backend/cle_secrete.txt
+
+# ---- Personal data: real documents, database backups, exports, diagnostics
+sauvegardes/
+*.dump
+*.sql.gz
+exports/
+*.csv
+*.zip
+backend/derniere_analyse/
+uploads/
+
+# ---- Python
+venv/
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+*.log
+
+# ---- Front-end (rebuilt with npm run build)
+frontend/node_modules/
+frontend/dist/
+
+# ---- Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
