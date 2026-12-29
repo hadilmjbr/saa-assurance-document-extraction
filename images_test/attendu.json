@@ -1,0 +1,60 @@
+{
+  "carte_grise_fictive_A.jpg": {
+    "type": "carte_grise",
+    "champs": {
+      "nom": "MEZIANE KARIM",
+      "adresse": "12 RUE DES FRERES BOUADOU",
+      "ville": "BIR MOURAD RAIS",
+      "profession": "COMMERCANT",
+      "immatriculation": "03456 115 31",
+      "marque": "RENAULT",
+      "type_vehicule": "MEGANE",
+      "genre": "VP",
+      "carrosserie": "BERLINE",
+      "energie": "ESSENCE",
+      "puissance": "6",
+      "nombre_places": "5",
+      "num_chassis": "VF1BZ0B0H52345678",
+      "date_mec": "2015",
+      "date_carte_grise": "2016-03-14"
+    }
+  },
+  "carte_grise_fictive_B.jpg": {
+    "type": "carte_grise",
+    "champs": {
+      "nom": "BENALI SAMIR",
+      "adresse": "CITE 500 LOGTS BT 12",
+      "profession": "INGENIEUR",
+      "immatriculation": "06248 109 16",
+      "ancienne_immatriculation": "112233 00 16",
+      "marque": "PEUGEOT",
+      "type_vehicule": "208",
+      "genre": "VP",
+      "carrosserie": "BERLINE",
+      "energie": "GASOIL",
+      "puissance": "6",
+      "nombre_places": "5",
+      "poids_total": "1580",
+      "charge_utile": "450",
+      "num_chassis": "VF3CCHMZ6KT123456",
+      "date_mec": "2009",
+      "date_carte_grise": "2019-05-22"
+    }
+  },
+  "carte_grise_fictive_C.jpg": {
+    "type": "carte_grise",
+    "champs": {
+      "nom": "KACI NADIA",
+      "ville": "BLIDA",
+      "immatriculation": "15234 216 09",
+      "marque": "HYUNDAI",
+      "type_vehicule": "ACCENT",
+      "energie": "GASOIL",
+      "puissance": "7",
+      "num_moteur": "D4FBL123456",
+      "cylindree": "1582",
+      "num_chassis": "KMHCT41DAGU765432",
+      "date_mec": "12/04/2016"
+    }
+  }
+}
