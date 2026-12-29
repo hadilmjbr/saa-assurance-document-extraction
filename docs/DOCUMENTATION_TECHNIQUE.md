@@ -125,13 +125,19 @@ avec de la perspective et parfois une ombre. Avant la lecture, `ocr.analyser_ima
    longer un vrai bord net (un cadre qui couperait le document à la limite d'une ombre est refusé) ;
 3. découpe avec une marge de 2 %, redressement (perspective) et réduction à 1600 px au plus.
 
+Gros plan (le document remplit toute la photo, rien à découper) : `ocr.pretraiter` ramène les images de
+plus de 2400 px à 1600 px, près de deux fois plus rapide à lire pour des champs aussi justes.
+
 Garde-fous : une image de moins de 1800 px (scan, capture, image déjà recadrée) n'est **pas modifiée**,
 et si aucun contour fiable n'est trouvé l'image est lue telle quelle. Les résultats des images déjà
 recadrées (dont tous les permis testés) restent donc strictement identiques.
 
 Essai sur 200 photos simulées (4000 × 3000 px : document posé sur une table, de travers, en perspective,
 avec ombre, flou + forte compression JPEG, ou téléphone tenu en portrait) : 196 documents bien
-recadrés, 4 photos lues telles quelles par prudence, aucun recadrage erroné.
+recadrés, 4 photos lues telles quelles par prudence, aucun recadrage erroné. Lecture OCR complète de
+ces photos (2 cartes grises + 1 permis fictifs, 6 situations) : les champs lus sont les mêmes que sur
+l'image d'origine, sauf sur la photo très floue et fortement compressée (une catégorie du permis mal
+lue, à corriger à la main).
 
 ## Exports CSV des tables de référence
 

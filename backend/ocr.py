@@ -81,7 +81,8 @@ def pretraiter(image):
     """
     Réglages choisis après comparaison sur nos images de test :
       - petite image (< 1000 px)  : agrandir x2  (meilleur résultat que x3 ou x4.5)
-      - très grande photo (> 2400 px) : réduire à 2400 px (plus rapide, même qualité)
+      - très grande photo (> 2400 px, gros plan pris au téléphone) : réduire à 1600 px
+        (essai sur des photos 4000 px : près de 2 fois plus rapide qu'à 2400 px, champs aussi justes)
       - puis niveaux de gris
     """
     hauteur, largeur = image.shape[:2]
@@ -89,7 +90,7 @@ def pretraiter(image):
     if plus_grand_cote < 1000:
         image = cv2.resize(image, None, fx=2, fy=2, interpolation=cv2.INTER_CUBIC)
     elif plus_grand_cote > 2400:
-        facteur = 2400 / plus_grand_cote
+        facteur = 1600 / plus_grand_cote
         image = cv2.resize(image, None, fx=facteur, fy=facteur, interpolation=cv2.INTER_AREA)
     return cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
 
